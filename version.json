@@ -1,6 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "0.6.2",
-  "apkUrl": "https://github.com/mhadhbimedwork-crypto/meccanic-garage-releases/raw/main/MeccanicGarage.apk",
-  "note": "Banco prova: marce e avvio con piu dita, lavorazioni Dremel salvate nel profilo, backup automatici nel dispositivo"
+  "versionCode": 27,
+  "versionName": "0.9.14",
+  "apkUrl": "https://github.com/mhadhbimedwork-crypto/meccanic-garage-releases/releases/download/v0.9.14/MeccanicoGarage_0.9.14_Completo.apk",
+  "apkBytes": 185167552,
+  "note": "Strada SS163 da 8,5 m con banchina, CARENA, gomme e cerchi in lega, pressioni pre-gara, Dremel con fresa quadra, frizioni rinforzate, comandi PC"
 }
