@@ -1,7 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "0.9.14",
-  "apkUrl": "https://github.com/mhadhbimedwork-crypto/meccanic-garage-releases/releases/download/v0.9.14/MeccanicoGarage_0.9.14_Completo.apk",
-  "apkBytes": 185167552,
-  "note": "Strada SS163 da 8,5 m con banchina, CARENA, gomme e cerchi in lega, pressioni pre-gara, Dremel con fresa quadra, frizioni rinforzate, comandi PC"
+  "versionCode": 29,
+  "versionName": "0.9.16",
+  "apkUrl": "https://github.com/mhadhbimedwork-crypto/meccanic-garage-releases/releases/download/v0.9.16/MeccanicoGarage_0.9.16_Completo.apk",
+  "apkBytes": 184393994,
+  "apkSha256": "34d0036bde504046336671a3f8e9b61c248653a1edf1386af541eb34e6ae4086",
+  "note": "Online: accesso, verifica Telegram, Marketplace certificato, sfide 1v1, garage nel cloud; espansioni calcolate, sella a filo, lente Dremel, download verificato"
 }
